@@ -1436,6 +1436,7 @@ Basic :
 Android and derivates :
 
 - The excellent GrapheneOS documentation : https://grapheneos.org/faq
+- GrapheneOS supported devices, with the minimum support date of each Pixel : https://secure-os.org/articles/grapheneos-supported-devices/
 - DivestOS : https://divestos.org
 - /e/ OS : https://e.foundation
 - Apps compatibility with and without microG : https://plexus.techlore.tech
